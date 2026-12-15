@@ -1,0 +1,6 @@
+stateDiagram-v2
+    [*] --> Idle
+    Idle --> Rendering: Задача
+    Rendering --> Ready: SVG
+    Ready --> Idle: Чтение
+    Ready --> [*]

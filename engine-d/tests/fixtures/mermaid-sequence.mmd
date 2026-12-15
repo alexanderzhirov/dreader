@@ -1,0 +1,7 @@
+sequenceDiagram
+    participant R as Читалка
+    participant W as Worker
+    R->>W: Рендер схемы
+    Note over R: Текст доступен
+    W-->>R: SVG готов
+    R->>R: Сохранить кеш

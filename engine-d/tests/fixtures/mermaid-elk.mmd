@@ -1,0 +1,9 @@
+---
+config:
+  layout: elk
+---
+flowchart LR
+  A["Документ"] --> B{"Кеш?"}
+  B -->|Да| C["Читать"]
+  B -->|Нет| D["Worker"]
+  D --> C
