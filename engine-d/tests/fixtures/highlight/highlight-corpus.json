@@ -1,0 +1,44 @@
+[
+  {
+    "id": "d",
+    "language": "d",
+    "source": "// D BetterC: чтение локального текста\nimport core.stdc.stdio : printf;\nstruct Page {\n    immutable int number = 42;\n    @nogc nothrow int index() const { return number; }\n}\nextern(C) int main() {\n    printf(\"HTML <tag> & Unicode: Привет\\n\");\n    return 0;\n}\n",
+    "expected_language": "d",
+    "expected_html_sha256": "faa4d0ec75243e7308dcc7f1e12c85a560d56629e7f7579574a27f9220e4bf17"
+  },
+  {
+    "id": "bash",
+    "language": "bash",
+    "source": "#!/bin/sh\n# Локальная проверка\nfor file in *.md; do\n    printf '%s\\n' \"$file\"\n    test -r \"$file\" || exit 1\ndone\n",
+    "expected_language": "bash",
+    "expected_html_sha256": "ccc32438aa1eca68f7846e3a8211610e20662b37a0cf1c30d77bf197cbdcbf8a"
+  },
+  {
+    "id": "cpp",
+    "language": "cpp",
+    "source": "// C++ struct and constexpr\n#include <array>\nstruct Page {\n    constexpr int count() const { return 4; }\n};\nconst auto pages = std::array<Page, 2>{};\n",
+    "expected_language": "cpp",
+    "expected_html_sha256": "d2dafc1bb0ac523474b6eb833ebbfb032e5f3b2ef5ae8d4d0411c8abadc6c487"
+  },
+  {
+    "id": "json",
+    "language": "json",
+    "source": "{\n  \"reader\": \"PB740\",\n  \"offline\": true,\n  \"count\": 24,\n  \"pages\": [\"Схема\", \"<script> & raw\"],\n  \"theme\": null\n}\n",
+    "expected_language": "json",
+    "expected_html_sha256": "afc9278838232ce73c9dabc014e4aa153d113b99166db5331bfae6455c6ed393"
+  },
+  {
+    "id": "javascript",
+    "language": "javascript",
+    "source": "const text = \"<tag> & Cyrillic: Привет\";\nconst answer = 42;\n",
+    "expected_language": "javascript",
+    "expected_html_sha256": "30928e02e1b0c4ffbe5ecffbdec42c4e23ee42ab071fb03eee0073d9fd33dfe9"
+  },
+  {
+    "id": "auto-json",
+    "language": null,
+    "source": "{\n  \"reader\": \"PB740\",\n  \"offline\": true,\n  \"count\": 24,\n  \"pages\": [\"Схема\", \"<script> & raw\"],\n  \"theme\": null\n}\n",
+    "expected_language": "json",
+    "expected_html_sha256": "afc9278838232ce73c9dabc014e4aa153d113b99166db5331bfae6455c6ed393"
+  }
+]

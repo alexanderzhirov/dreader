@@ -1,0 +1,61 @@
+{
+  "versions": {
+    "chart.js": "4.6.2",
+    "highlight.js": "11.12.0",
+    "katex": "0.19.1"
+  },
+  "bundler": "esbuild 0.28.2",
+  "format": "PBMOD01",
+  "entries": [
+    "chart.js",
+    "highlight.js",
+    "katex.js"
+  ],
+  "moduleCount": 4,
+  "bytes": 1567447,
+  "sha256": "e98b305ce4fda05b72bb764fc339c2bc50a1565cc678ee5f3f57641c4484c70d",
+  "dependencies": [
+    {
+      "name": "@kurkle/color",
+      "version": "0.6.6",
+      "license": "MIT"
+    },
+    {
+      "name": "chart.js",
+      "version": "4.6.2",
+      "license": "MIT"
+    },
+    {
+      "name": "highlight.js",
+      "version": "11.12.0",
+      "license": "BSD-3-Clause"
+    },
+    {
+      "name": "katex",
+      "version": "0.19.1",
+      "license": "MIT"
+    }
+  ],
+  "modules": [
+    {
+      "name": "chart.js",
+      "bytes": 208952,
+      "sha256": "940bd5af4fb1fab568744fce173aff63a4cdcd3f9124129d3a7e3de2728a5375"
+    },
+    {
+      "name": "chunks/chunk-6DHFEWGX.js",
+      "bytes": 577,
+      "sha256": "11247d28c5c2fb3d976002c2b55fecb6ba19fd88153e11d2c7af5832fd6ff331"
+    },
+    {
+      "name": "highlight.js",
+      "bytes": 1089611,
+      "sha256": "7e2147a977823e8a33d5f47180bd6c7986e666bcbd384ff3df198820d69a8bad"
+    },
+    {
+      "name": "katex.js",
+      "bytes": 268211,
+      "sha256": "42b14afb337d66424f28cb0433482acca1bf6229afe09e6891c15430c2e26b41"
+    }
+  ]
+}
