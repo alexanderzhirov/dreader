@@ -1,0 +1,36 @@
+# Sparse checkout of the public PocketBook SDK (github.com/pocketbook/SDK_6.3.0,
+# SDK-B288): the GCC 6.3 cross compiler, binutils, the target sysroot headers
+# and libraries the reader links with, and the InkView ABI for its probes.
+/SDK-B288/usr/bin/arm-obreey-linux-gnueabi-*
+/SDK-B288/usr/libexec/gcc/
+/SDK-B288/usr/lib/gcc/
+/SDK-B288/usr/lib/libgmp.so*
+/SDK-B288/usr/lib/libmpc.so*
+/SDK-B288/usr/lib/libmpfr.so*
+/SDK-B288/usr/lib/libz.so*
+/SDK-B288/usr/arm-obreey-linux-gnueabi/bin/ar
+/SDK-B288/usr/arm-obreey-linux-gnueabi/bin/as
+/SDK-B288/usr/arm-obreey-linux-gnueabi/bin/ld
+/SDK-B288/usr/arm-obreey-linux-gnueabi/bin/ld.bfd
+/SDK-B288/usr/arm-obreey-linux-gnueabi/bin/nm
+/SDK-B288/usr/arm-obreey-linux-gnueabi/bin/objcopy
+/SDK-B288/usr/arm-obreey-linux-gnueabi/bin/objdump
+/SDK-B288/usr/arm-obreey-linux-gnueabi/bin/ranlib
+/SDK-B288/usr/arm-obreey-linux-gnueabi/bin/readelf
+/SDK-B288/usr/arm-obreey-linux-gnueabi/bin/strip
+/SDK-B288/usr/arm-obreey-linux-gnueabi/include/c++/
+/SDK-B288/usr/arm-obreey-linux-gnueabi/sysroot/lib/
+/SDK-B288/usr/arm-obreey-linux-gnueabi/sysroot/usr/include/
+/SDK-B288/usr/arm-obreey-linux-gnueabi/sysroot/usr/local/include/
+/SDK-B288/usr/arm-obreey-linux-gnueabi/sysroot/usr/local/lib/libinkview.so
+/SDK-B288/usr/arm-obreey-linux-gnueabi/sysroot/usr/lib/*crt1.o
+/SDK-B288/usr/arm-obreey-linux-gnueabi/sysroot/usr/lib/crt[in].o
+/SDK-B288/usr/arm-obreey-linux-gnueabi/sysroot/usr/lib/libc.*
+/SDK-B288/usr/arm-obreey-linux-gnueabi/sysroot/usr/lib/libc_nonshared.a
+/SDK-B288/usr/arm-obreey-linux-gnueabi/sysroot/usr/lib/libdl.*
+/SDK-B288/usr/arm-obreey-linux-gnueabi/sysroot/usr/lib/libm.*
+/SDK-B288/usr/arm-obreey-linux-gnueabi/sysroot/usr/lib/libpthread.*
+/SDK-B288/usr/arm-obreey-linux-gnueabi/sysroot/usr/lib/libpthread_nonshared.a
+/SDK-B288/usr/arm-obreey-linux-gnueabi/sysroot/usr/lib/librt.*
+/SDK-B288/usr/arm-obreey-linux-gnueabi/sysroot/usr/lib/libstdc++.*
+/SDK-B288/usr/arm-obreey-linux-gnueabi/sysroot/usr/lib/libutil.*

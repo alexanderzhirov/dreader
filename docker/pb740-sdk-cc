@@ -1,0 +1,6 @@
+#!/bin/sh
+# PocketBook SDK C compiler for the PB740: ARMv7-A Cortex-A7, NEON, softfp.
+set -eu
+exec "${PBMD_SDK}/usr/bin/arm-obreey-linux-gnueabi-gcc.br_real" \
+  --sysroot="${PBMD_SDK}/usr/arm-obreey-linux-gnueabi/sysroot" \
+  -march=armv7-a -mtune=cortex-a7 -mfpu=neon -mfloat-abi=softfp "$@"

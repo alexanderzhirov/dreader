@@ -1,0 +1,16 @@
+.git
+.dub
+.idea
+.vscode
+build
+out
+test-results
+work
+engine-d/.dub
+engine-d/build
+**/__pycache__
+**/node_modules
+**/*.o
+**/*.a
+**/*.log
+**/*.swp
