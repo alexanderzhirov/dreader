@@ -5,6 +5,12 @@
 собственные. JavaScript-библиотеки диаграмм исполняет QuickJS в отдельном
 фоновом процессе. Сеть не используется.
 
+<p align="center">
+  <img src="images/reading-diagram.png" width="32%" alt="Страница документа с диаграммой последовательности Mermaid">
+  <img src="images/reading-table.png" width="32%" alt="Страница документа с таблицей">
+  <img src="images/diagram-viewer.png" width="32%" alt="Просмотр схемы Mermaid с кнопками масштаба">
+</p>
+
 ## Возможности
 
 - Markdown (CommonMark) и расширения GitHub: таблицы, списки задач,
