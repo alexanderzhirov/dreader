@@ -1,0 +1,34 @@
+{
+  "name": "dreader-native-engine",
+  "description": "Local D rendering engine of DReader: HTML/CSS, SVG, layout, media and the QuickJS script bridge",
+  "targetType": "staticLibrary",
+  "targetName": "dreader-native-engine",
+  "targetPath": "build/dub",
+  "sourcePaths": [
+    "src"
+  ],
+  "importPaths": [
+    "src"
+  ],
+  "stringImportPaths": [
+    "src"
+  ],
+  "configurations": [
+    {
+      "name": "library",
+      "targetName": "dreader-native-engine",
+      "dflags": [
+        "-linkonce-templates"
+      ],
+      "targetPath": "build/full-d-dub"
+    },
+    {
+      "name": "full-d",
+      "targetName": "dreader-native-engine-full-d",
+      "dflags": [
+        "-linkonce-templates"
+      ],
+      "targetPath": "build/full-d-dub"
+    }
+  ]
+}
