@@ -1,0 +1,35 @@
+# Build, distribution and diagnostic outputs
+/build/
+/engine-d/build/
+/out/
+/work/
+/test-results/
+
+# DUB and local dependency caches
+**/.dub/
+**/node_modules/
+**/.cache/
+/dub.selections.json.tmp
+
+# Temporary compiler, interpreter and editor files
+**/__pycache__/
+*.py[cod]
+*.o
+*.a
+*.so
+*.so.*
+*.core
+/core
+/engine-d/core
+*.pbm.tmp-*
+.native-svg-*.cache
+.native-source-*
+.native-write-*
+*.log
+*.swp
+*~
+.DS_Store
+
+# Personal IDE settings (shared formatting lives in .editorconfig)
+/.vscode/
+/.idea/
