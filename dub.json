@@ -1,0 +1,132 @@
+{
+  "name": "dreader-pb740",
+  "description": "Offline PocketBook PB740 reader core in idiomatic full D",
+  "targetType": "executable",
+  "targetPath": "build/dub",
+  "sourcePaths": [
+    "src/reader/markdown",
+    "src/reader/navigation",
+    "engine-d/src/pbengine/css",
+    "engine-d/src/pbengine/dom",
+    "engine-d/src/pbengine/html",
+    "engine-d/src/pbengine/layout",
+    "apps/native-reader",
+    "src/reader/native_diagrams",
+    "engine-d/src/pbengine/svg",
+    "engine-d/src/pbengine/vector",
+    "src/reader/native_media",
+    "engine-d/src/pbengine/table",
+    "engine-d/src/pbengine/image",
+    "src/reader/resources",
+    "engine-d/src/pbengine/typography"
+  ],
+  "sourceFiles": [
+    "engine-d/src/pbengine/surface.d",
+    "engine-d/src/pbengine/font.d",
+    "engine-d/src/pbengine/highlight/cached.d",
+    "engine-d/src/pbengine/highlight/fragment.d",
+    "engine-d/src/pbengine/highlight/model.d",
+    "engine-d/src/pbengine/highlight/palette.d",
+    "engine-d/src/pbengine/drawio/buffer.d",
+    "engine-d/src/pbengine/drawio/xml.d",
+    "engine-d/src/pbengine/drawio/compressed.d",
+    "engine-d/src/pbengine/drawio/document.d",
+    "src/reader/runtime_entry.d"
+  ],
+  "importPaths": [
+    "src",
+    "engine-d/src",
+    "apps/native-reader"
+  ],
+  "stringImportPaths": [
+    "engine-d/src",
+    "assets/icon"
+  ],
+  "mainSourceFile": "apps/native-reader/main.d",
+  "preBuildCommands": [
+    "bash tools/dub-prepare.sh"
+  ],
+  "libs": [
+    "jpeg",
+    "harfbuzz",
+    "freetype",
+    "z",
+    "m",
+    "pthread"
+  ],
+  "lflags": [
+    "-L$PACKAGE_DIR/build/dub-objects",
+    "$PACKAGE_DIR/build/dub-objects/libjpeg_bridge.a"
+  ],
+  "extraDependencyFiles": [
+    "tools/dub-prepare.sh",
+    "engine-d/c/jpeg_bridge.c"
+  ],
+  "configurations": [
+    {
+      "name": "native-host",
+      "targetName": "pb740-native-reader",
+      "preBuildCommands": [
+        "bash tools/full-d/build-host-runtime.sh"
+      ],
+      "lflags": [
+        "-L$PACKAGE_DIR/build/full-d-runtime/host/lib"
+      ],
+      "dflags": [
+        "-link-defaultlib-shared=false",
+        "-linkonce-templates"
+      ],
+      "extraDependencyFiles": [
+        "tools/full-d/build-host-runtime.sh",
+        "tools/full-d/build-runtime.sh"
+      ],
+      "targetPath": "build/full-d-dub"
+    },
+    {
+      "name": "full-d-host",
+      "targetName": "pb740-native-reader-full-d",
+      "preBuildCommands": [
+        "bash tools/full-d/build-host-runtime.sh"
+      ],
+      "lflags": [
+        "-L$PACKAGE_DIR/build/full-d-runtime/host/lib"
+      ],
+      "dflags": [
+        "-link-defaultlib-shared=false",
+        "-linkonce-templates"
+      ],
+      "extraDependencyFiles": [
+        "tools/full-d/build-host-runtime.sh",
+        "tools/full-d/build-runtime.sh"
+      ],
+      "targetPath": "build/full-d-dub"
+    },
+    {
+      "name": "native-ui-host",
+      "targetName": "pb740-dreader-host",
+      "preBuildCommands": [
+        "bash tools/full-d/build-host-runtime.sh"
+      ],
+      "lflags": [
+        "-L$PACKAGE_DIR/build/full-d-runtime/host/lib"
+      ],
+      "dflags": [
+        "-link-defaultlib-shared=false",
+        "-linkonce-templates"
+      ],
+      "extraDependencyFiles": [
+        "tools/full-d/build-host-runtime.sh",
+        "tools/full-d/build-runtime.sh"
+      ],
+      "targetPath": "build/full-d-dub",
+      "sourcePaths": [
+        "src/ui",
+        "apps/native-ui"
+      ],
+      "excludedSourceFiles": [
+        "apps/native-reader/main.d"
+      ],
+      "mainSourceFile": "apps/native-ui/main.d"
+    }
+  ]
+}
