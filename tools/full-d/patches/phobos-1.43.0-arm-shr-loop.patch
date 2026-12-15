@@ -1,0 +1,13 @@
+--- std/internal/math/biguintarm.d
++++ std/internal/math/biguintarm.d
+@@ -418,8 +418,8 @@
+              add   r7,r7,r0
+              str   r7,[${0:m},r5,LSL #2] @ Store *(dest + index)
+              lsl   r0,r6,$4
+-             cmp   $1,r5
+-             bhi   1b`,
++             cmp   r5,#0
++             bne   1b`,
+           "=*m,r,*m,r,r,~{r0},~{r5},~{r6},~{r7},~{cpsr}",
+           dest.ptr, dest.length, src.ptr, numbits, 32-numbits);
+ }
